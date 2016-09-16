@@ -1,3 +1,3 @@
 This wiki page serves to explain rationales behind the website's design.
 
-The current website design was created by Brandon Cheng in 2014. A flat approach was taken using a color pallet from [http://flatuicolors.com/](http://flatuicolors.com/)
+The current website design was redesigned by Tim Scalzo in 2015-16. The official colors used are found [here](https://docs.google.com/document/d/1osKZBafFCetyKy_8zcLG-VpnZgxy6UWzadQuC-JZQuI/edit?usp=sharing).
